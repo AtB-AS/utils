@@ -58,6 +58,7 @@ export const TravelRightType = z.object({
   authorityRef: z.string(),
   tariffZoneRefs: z.array(z.string()).optional(),
   fareZoneRefs: z.array(z.string()).optional(),
+  groupOfFareZonesRef: z.string().optional(),
   startPointRef: z.string().nullish().transform(nullishToOptional),
   endPointRef: z.string().nullish().transform(nullishToOptional),
   direction: z
