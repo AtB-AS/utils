@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.1.0](https://github.com/AtB-AS/utils/compare/v8.0.2...v8.1.0) (2026-12-22)
+
+
+### Features
+
+* Add group of fare zones field ([#70](https://github.com/AtB-AS/utils/issues/70)) ([108699b](https://github.com/AtB-AS/utils/commit/108699b156887364c97ca45deb60c2aca8c750fc))
+
 ## [8.0.2](https://github.com/AtB-AS/utils/compare/v8.0.1...v8.0.2) (2026-11-13)
 
 
